@@ -194,7 +194,7 @@ r.font.color.rgb = RGBColor(0xD9, 0xE2, 0xEC)
 
 p = tf1.add_paragraph()
 r = p.add_run()
-r.text = "Integrantes:  [Integrante 1]  •  [Integrante 2]  •  [Integrante 3]"
+r.text = "Integrantes:  Nicolás Cifuentes  •  Joaquín Pizarro  •  Carlos Colmenares"
 r.font.name = "Calibri"
 r.font.size = Pt(15)
 r.font.bold = True

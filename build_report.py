@@ -149,11 +149,9 @@ r_m = p_meta.add_run(
     "Grupo: 03 (Semilla aleatoria = 3)\n"
     "Conjunto de datos: Default of Credit Card Clients (Repositorio UCI, ID 350)\n\n"
     "Integrantes:\n"
-    "• [Nombre y Apellido Integrante 1]\n"
-    "• [Nombre y Apellido Integrante 2]\n"
-    "• [Nombre y Apellido Integrante 3]\n"
-    "• [Nombre y Apellido Integrante 4]\n"
-    "• [Nombre y Apellido Integrante 5]\n\n"
+    "• Nicolás Cifuentes\n"
+    "• Joaquín Pizarro\n"
+    "• Carlos Colmenares\n\n"
     "Enlace a la aplicación web (Streamlit): [Pegar URL pública sin credenciales]\n"
     "Enlace al repositorio GitHub: [Pegar URL del repositorio]\n"
     "Enlace a presentación grabada: [Pegar URL pública del video]\n\n"
@@ -361,14 +359,13 @@ add_heading_1("Anexo C: Declaración de Contribuciones del Grupo 03")
 add_table(
     ["Integrante", "Tareas realizadas en el proyecto"],
     [
-        ["[Integrante 1]", "Comprensión del problema (CRISP-DM), ficha UCI y redacción del informe."],
-        ["[Integrante 2]", "Análisis exploratorio de datos (EDA), gráficos y muestra estratificada 80 %."],
-        ["[Integrante 3]", "Limpieza de datos, PCA e ingeniería de características con IA."],
-        ["[Integrante 4]", "Modelado, validación cruzada k=5, evaluación técnica y revisión de fuga."],
-        ["[Integrante 5]", "Desarrollo del dashboard en Streamlit + Plotly, despliegue web y demo grabada."],
+        ["Nicolás Cifuentes", "Comprensión del problema (CRISP-DM), EDA, muestra estratificada 80 %, limpieza, PCA e ingeniería de características."],
+        ["Joaquín Pizarro", "Modelado, validación cruzada k=5, evaluación técnica, revisión de fuga de información y redacción del informe."],
+        ["Carlos Colmenares", "Desarrollo del dashboard en Streamlit + Plotly, despliegue web, revisión crítica con IA y demostración grabada."],
     ],
 )
 
 output_path = "Informe_Solemne_III_Grupo_03.docx"
 doc.save(output_path)
 print(f"Informe generado exitosamente: {output_path}")
+
