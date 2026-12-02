@@ -202,7 +202,7 @@ r.font.color.rgb = WHITE
 
 # === SLIDE 2: PROBLEMA Y CRITERIO DE ÉXITO ===
 s2 = prs.slides.add_slide(blank_layout)
-add_header(s2, "1. Comprensión del Problema y Criterio de Éxito", "Integrante 1")
+add_header(s2, "1. Comprensión del Problema y Criterio de Éxito", "Nicolás Cifuentes")
 add_card(
     s2, 0.55, 1.35, 5.95, 2.55,
     "Contexto y Usuario",
@@ -235,7 +235,7 @@ add_footer(s2, 2)
 
 # === SLIDE 3: DATOS, MUESTRA Y PREPARACIÓN ===
 s3 = prs.slides.add_slide(blank_layout)
-add_header(s3, "2. Datos, Muestra (80 %) y Preparación", "Integrante 1")
+add_header(s3, "2. Datos, Muestra (80 %) y Preparación", "Nicolás Cifuentes")
 
 steps_info = [
     ("30.000", "Dataset UCI Real\n(0 faltantes, no sintético)"),
@@ -293,7 +293,7 @@ add_footer(s3, 3)
 
 # === SLIDE 4: MODELADO Y EVALUACIÓN TÉCNICA ===
 s4 = prs.slides.add_slide(blank_layout)
-add_header(s4, "3. Modelado, Validación y Resultados Técnicos", "Integrante 2")
+add_header(s4, "3. Modelado, Validación y Resultados Técnicos", "Joaquín Pizarro")
 
 s4.shapes.add_picture("assets/model_comparison.png", Inches(0.5), Inches(1.3), width=Inches(6.7))
 
@@ -321,7 +321,7 @@ add_footer(s4, 4)
 
 # === SLIDE 5: HALLAZGO PRINCIPAL ===
 s5 = prs.slides.add_slide(blank_layout)
-add_header(s5, "4. Hallazgo Principal e Interpretación del Riesgo", "Integrante 2")
+add_header(s5, "4. Hallazgo Principal e Interpretación del Riesgo", "Joaquín Pizarro")
 
 s5.shapes.add_picture("assets/feature_importance.png", Inches(0.5), Inches(1.3), width=Inches(6.7))
 
@@ -347,7 +347,7 @@ add_footer(s5, 5)
 
 # === SLIDE 6: DECISIÓN, LIMITACIONES Y DEMO ===
 s6 = prs.slides.add_slide(blank_layout)
-add_header(s6, "5. Propuesta de Aplicación y Limitaciones", "Integrante 2 → 3")
+add_header(s6, "5. Propuesta de Aplicación y Limitaciones", "Joaquín → Carlos")
 
 add_card(
     s6, 0.55, 1.35, 5.95, 4.05,
@@ -378,7 +378,7 @@ tf_b = banner.text_frame
 pb = tf_b.paragraphs[0]
 pb.alignment = PP_ALIGN.CENTER
 rb = pb.add_run()
-rb.text = "A continuación: Demostración en vivo del Dashboard Interactivo (Streamlit + Plotly) — Integrante 3"
+rb.text = "A continuación: Demostración en vivo del Dashboard Interactivo (Streamlit + Plotly) — Carlos Colmenares"
 rb.font.name = "Calibri"
 rb.font.size = Pt(18)
 rb.font.bold = True
