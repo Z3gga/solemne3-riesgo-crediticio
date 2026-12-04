@@ -142,9 +142,9 @@ threshold = st.sidebar.slider(
     "1. Umbral de decisión (Prob. Default)",
     min_value=0.10,
     max_value=0.90,
-    value=0.50,
-    step=0.02,
-    help="Probabilidad mínima para clasificar a un cliente en riesgo de mora (Default = 1). Bajar el umbral prioriza el Recall.",
+    value=0.43,
+    step=0.01,
+    help="Umbral calibrado en CV out-of-fold: 0.43 (para Recall >= 0.70 en entrenamiento). Bajar el umbral prioriza detectar morosos.",
 )
 
 edu_options = ["Todos"] + [EDU_LABELS[k] for k in sorted(EDU_LABELS.keys())]
@@ -230,10 +230,10 @@ with c_ctx2:
         """
         <div class="info-card">
             <strong>💡 Hallazgo Principal e Implicación</strong><br>
-            El peor atraso histórico de 6 meses (<code>MAX_DELAY</code>, creada con IA) y el estado reciente
-            <code>PAY_0</code> dominan la predicción. Con umbral <code>0.50</code> el modelo logra
-            <strong>ROC-AUC = 0.7802</strong> y <strong>Recall = 0.6313</strong>; al ajustar el umbral a
-            <code>0.42</code> en la barra lateral se supera el <strong>70 % de Recall</strong> objetivo.
+            El estado de pago reciente (<code>PAY_0</code>) y las variables creadas con IA
+            (<code>NUM_DELAYED_MONTHS</code>, <code>UTILIZATION_1</code> y <code>MAX_DELAY</code>) dominan la predicción.
+            <strong>Random Forest (Balanceado)</strong> logra <strong>ROC-AUC = 0.7790</strong> en prueba;
+            con umbral <code>0.50</code> obtiene <strong>Recall = 0.6162</strong> y con el umbral calibrado en CV (<code>0.43</code>) alcanza <strong>0.6715</strong>.
         </div>
         """,
         unsafe_allow_html=True,

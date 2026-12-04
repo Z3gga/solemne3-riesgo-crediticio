@@ -1,0 +1,6 @@
+Modelo,CV Recall (0.50),CV Precision (0.50),CV F1 (0.50),CV ROC-AUC,CV Accuracy
+Random Forest (Balanceado),0.6341,0.4784,0.5453,0.7895,0.7661
+HistGradientBoosting (Balanceado),0.6446,0.4599,0.5368,0.7885,0.7539
+Línea Base: Árbol (depth=3),0.6782,0.4142,0.5143,0.7654,0.7167
+Regresión Logística (Balanceada),0.6325,0.4537,0.5283,0.7628,0.7502
+Línea Base: Dummy (Mayoritaria),0.0,0.0,0.0,0.5,0.7788
