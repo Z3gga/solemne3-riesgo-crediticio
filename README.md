@@ -3,7 +3,7 @@
 **Asignatura:** Introducción a la Ciencia de Datos (Universidad San Sebastián)  
 **Grupo:** 03 (`RANDOM_STATE = 3`)  
 **Dataset:** [Default of Credit Card Clients — UCI ID 350](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) (`DOI: 10.24432/C55S3H`)  
-**Aplicación web pública (Streamlit):** `[Pegar URL pública de Streamlit Community Cloud]`
+**Aplicación web pública (Streamlit):** https://solemne3-riesgo-crediticio-mhrhzjmrvclaqveby3gacb.streamlit.app/
 
 ---
 
